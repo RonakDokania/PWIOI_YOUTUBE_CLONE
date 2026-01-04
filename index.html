@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PWIOI</title>
+    <!-- <link rel="stylesheet" href="node_modules/bootstrap-icons/font/bootstrap-icons.css"> -->
+    <style type="text/css">
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            border-bottom: 1px solid #ddd;
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .left-icons span,
+        .right-icons span {
+            margin-right: 15px;
+            font-size: 24px;
+        }
+
+        .youtube {
+            font-size: 20px;
+            font-family: Arial;
+        }
+
+        /* SEARCH BAR */
+        .search-box {
+            display: flex;
+            align-items: center;
+            width: 45%;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 8px 14px;
+            border-radius: 20px;
+            border: 1px solid #888;
+            font-size: 16px;
+        }
+
+        .search-icon {
+            margin-left: -35px;
+            font-size: 22px;
+            cursor: pointer;
+        }
+        section{
+            display: grid;
+            grid-template-columns: 3fr 9fr;
+        }
+        nav span{
+            font-size: 25px;
+            display: block;
+            margin-left: 5px;
+        }
+        nav .abc{
+            margin-top: 30px;
+        }
+        .header-image{
+            border-radius: 25px;
+            margin-top: 5px;
+        }
+        .bi-list{
+            font-size: 25px;
+            margin-left: 5px;
+        }
+        .bi-youtube{
+            font-size: 25px;
+            color: red;
+            margin-left: 20px;
+        }
+        .bi-mic-fill{
+            font-size: 25px;
+            margin-left: 30px;
+        }
+        .bi-plus-lg{
+            font-size: 25px;
+            margin-left: 60px;
+        }
+        .bi-bell{
+            font-size: 25px;
+            margin-left: 30px;
+        }
+        header .bi-person-circle{
+            font-size: 25px;
+            margin-left: 30px;
+        }
+        .youtube{
+            margin-bottom: 5px;
+            font-size: 20px;
+            font-family: Arial;
+        }
+        .pw{
+            border-radius: 100%;
+            float: left;
+        }
+        .header-line{
+            font-size: 40px;
+            font-family: Arial;
+            font-weight: bold;
+        }
+        nav .bi-person-circle{
+            font-size: 25px;
+            margin-left: 5px;
+        }
+        ul{
+            list-style-type: none;
+        }
+        .link{
+            color: blue;
+        }
+        .subscribe{
+            background-color: black;
+            color: white;
+            width: 70px;
+            margin-left: 165px;
+            height: 20px;
+            padding: 7px;
+            border-radius: 50px;
+            margin-top: 10px;
+            font-family: Arial;
+        }
+        .first li{
+            padding-top: 10px;
+        }
+        .second li{
+            display: inline;
+            padding-left: 20px;
+            font-weight: bold;
+            font-family: Arial;
+        }
+        .first-video{
+            border-radius: 15px;
+            
+            float: left;
+        }
+        .first{
+            margin-top: 20px;
+
+        }
+        .ioi li{
+            padding-top: 10px;
+        }
+        .popular{
+            font-size: 20px;
+            font-weight: bold;
+            font-family: Arial;
+            margin-top: 5px;
+            
+        }
+        .head{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+        }
+        .bottom{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+        }
+
+        
+        
+    
+    </style>
+</head>
+<body>
+    <header>
+        <div class="left-icons">
+            <span class="bi bi-list"></span>
+            <span class="bi bi-youtube" style="color:red;"></span>
+            <span class="youtube"><b>YouTube</b> <sup>IN</sup></span>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <span class="bi bi-search search-icon"></span>
+        </div>
+
+        <div class="right-icons">
+            <span class="bi bi-mic-fill"></span>
+            <span class="bi bi-plus-lg"></span>
+            <span>Create</span>
+            <span class="bi bi-bell"></span>
+            <span class="bi bi-person-circle"></span>
+        </div>
+    </header>
+    <section>
+    <nav>
+        <div class="abc">
+        <span class="bi bi-house-door"></span>
+        <div>Home</div>
+        </div>
+        <div class="abc">
+        <span class="bi bi-file-music"></span>
+        <div>Shorts</div>
+        </div>
+        <div class="abc">
+        <span class="bi bi-tv"></span>
+        <div>Subscriptions</div>
+        </div>
+        <div class="abc">
+        <span class="bi bi-person-circle"></span>
+        <div>You</div>
+        </div>
+
+    </nav>
+    <main>
+        <img src="../public/images/pwioi.png" height="180" width="1100" class="header-image">
+        <div>
+            <img src="../public/images/pw.png" height="200px" width="200px" class="pw">
+            <ul class="first">
+            <li class="header-line">&nbsp;PW Institute of Innovation</li>
+            <li>&nbsp;&nbsp;<b>@PW-IOI</b>•7.91K subscribers•230 videos</li>
+            <li>&nbsp;&nbsp;At PW Institute of Innovation, innovation isn’t optional—it’s a way of life. We blend real-world exposure with academic excellence to <br>&nbsp;&nbsp;create a transformative undergraduate experience that prepares students to solve tomorrow’s challenges today. ...more</li>
+            <li class="link">&nbsp;&nbsp;pwioi.com/?utm_source=Youtube&utm_medium=Social&utm_campaign=Organic and 8 more links</li>
+            <li class="subscribe">Subscribe</li>
+            </ul>
+        </div>
+        <div>
+            <ul class="second">
+                <li><u>Home</u></li>
+                <li>Videos</li>
+                <li>Shorts</li>
+                <li>Playlists</li>
+                <li>Community<span class="bi bi-search"></span></li>
+                
+            </ul>
+        </div>
+        <hr>
+        <div class="first">
+            <iframe width="400" height="215" src="https://www.youtube.com/embed/UnCrj9xJzAU?si=gqSZQopKRELspkne" frameborder="0" class="first-video"></iframe>
+            <div>
+                <ul class="ioi">
+                    <li><b>&nbsp;&nbsp;&nbsp;What is PW IOI ?</b></li>
+                    <li>&nbsp;&nbsp;&nbsp;28,722 views . 8 months ago</li>
+                    <li>&nbsp;&nbsp;&nbsp;Curious about PW IOI? Discover everything you need to know in this enlightening video!<br>&nbsp;&nbsp;🌟📚 Join us as we unravel the mysteries behind PW IOI, its significance, and how it can <br>&nbsp;&nbsp;&nbsp;benefit you on your academic journey. Whether you're a student seeking to excel in your <br>&nbsp;&nbsp;&nbsp;studies or simply intrigued by this concept, this video provides valuable insights and <br>&nbsp;&nbsp;&nbsp;explanations. 📌World-class education in Computer Science and AI, and </li>
+                    <li>&nbsp;&nbsp;&nbsp;READ MORE</li>
+                </ul>
+            </div>
+        </div>
+        <br>
+        <hr color="grey">
+        <div>
+            <span class="popular">Popular Videos</span>
+        </div>
+        <br>
+        <div class="head">
+        <div>
+        <iframe src="https://www.youtube.com/embed/UnCrj9xJzAU?si=2XEfF7vKCSrGpVhT" frameborder="0" width="215" height="130"></iframe>
+        <span>
+            <div>What Is PW IOI ?</div>
+            <div>28K views.8 months ago</div>
+        </span>
+        </div>
+        <div>
+        <iframe src="https://www.youtube.com/embed/xL8op-oqRTg?si=f01JS8-kHm7PZe-m" frameborder="0" width="215" height="130"></iframe>
+        <span>
+            <div>PW IOI Campus Tour | PW <br>Institute of Innovation</div>
+            <div>25K views.1 year ago</div>
+        </span>
+        </div>
+        <div>
+        <iframe src="https://www.youtube.com/embed/scX-jneH0hU?si=rQHf3e1nT-I2ScUd" frameborder="0" width="215" height="130"></iframe>
+        <span>
+            <div>How to get into PW IOI?|<br>Complete admission process</div>
+            <div>20K views.6 months ago</div>
+        </span>
+        </div>
+        <div>
+        <iframe src="https://www.youtube.com/embed/PQETL7t6Nlk?si=APoc579EmF9Ut1z2" frameborder="0" width="215" height="130"></iframe>
+        <span>
+            <div>PW Teachers Motivating PW <br>IOI Students | Path to...</div>
+            <div>18K views.9 months ago</div>
+        </span>
+        </div>
+        <div>
+        <iframe src="https://www.youtube.com/embed/qEdXzrsLirk?si=0lrKtIChkdj0InPU" frameborder="0" width="215" height="130"></iframe>
+        <span>
+            <div>PW IOI Hostel Tour | PW <br> Institute of Innovation</div>
+            <div>113K views.1 year ago</div>
+        </span>
+        </div>
+        </div>
+        <br><br>
+        <hr color="grey">
+        <div>
+            <span class="popular">For You</span>
+        </div>
+        <br>
+        <div class="bottom">
+        <div>
+        <iframe src="https://www.youtube.com/embed/WLSdmn56qYg?si=iD30_3ilaMshA0q8" frameborder="0" width="360" height="200"></iframe>
+        <span>
+            <div>Can AI Replace Humans in 2025? 'Good or Bad' <br>Debate on Artificial Intelligence</div>
+            <div>485 views.7 days ago</div>
+        </span>
+        </div>
+        <div>
+        <iframe src="https://www.youtube.com/embed/PQETL7t6Nlk?si=3z5yQLGBYUGZc1a6" frameborder="0" width="360" height="200"></iframe>
+        <span>
+            <div>How You Can Improve Your SLEEP CYCLE? 🤔🤔<br> Best Sleeping Hours?</div>
+            <div>672 views.10 months ago</div>
+        </span>
+        </div>
+        <div>
+        <iframe src="https://www.youtube.com/embed/t0UD_LVy8mA?si=T5R2YVIXdAP0z8Xp" frameborder="0" width="360" height="200"></iframe>
+        <span>
+            <div>Manifesto Presentations | PW IOI Student Club <br> Elections 2024-25</div>
+            <div>439 views.3 weeks ago</div>
+        </span>
+        </div>
+        </div>
+        
+    
+    </main>
+    </section>
+    
+</body>
+</html>
